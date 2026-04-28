@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Daniel Wappner — PhD Candidate.">
+    <title>Daniel Wappner | PhD Candidate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="lang-switcher">
+        <button class="toggle-btn" onclick="toggleLanguage()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <span id="lang-label">ES</span>
+        </button>
+    </nav>
+
+    <div class="container">
+
+        <header style="padding-bottom: 32px;">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <span class="mono">PhD Candidate</span>
+                    <h1>Daniel Wappner</h1>
+
+                    <p class="hero-sub lang-en">I am a PhD Candidate in Computer Science at the <a
+                            href="https://exactas.uba.ar/" class="hero-link"><strong>University of Buenos Aires (UBA)</strong></a>.
+                            I work on software analysis methods with a focus on security, co-advised by Diego Garbervetsky, Víctor Braberman, and Sebastián Uchitel. My current research focuses on employing state-aware abstractions to guide vulnerability discovery on the Linux kernel. Beyond my core research, I have a broad interest in software testing, formal methods, and computational logic.</p>
+                    
+                    <p class="hero-sub lang-es">Soy Candidato a Doctor en Ciencias de la Computación en la <a href="https://exactas.uba.ar/" class="hero-link"><strong>Universidad de Buenos Aires (UBA)</strong></a>. Trabajo en métodos de análisis de software con enfoque en seguridad, bajo la co-dirección de Diego Garbervetsky, Víctor Braberman y Sebastián Uchitel. Mi investigación actual se centra en emplear abstracciones sensibles al estado para guiar el descubrimiento de vulnerabilidades en el kernel de Linux. Más allá de mi investigación principal, me interesan áreas generales como el testing, los métodos formales y la lógica computacional.</p>
+
+                    <p class="hero-advisor" style="margin-top: 20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="vertical-align: -1px; margin-right: 3px;">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>Buenos Aires, Argentina</p>
+                </div>
+
+                <div class="hero-photo">
+                    <img src="dani.jpeg" alt="Daniel Wappner">
+                </div>
+            </div>
+
+            <div class="hero-affiliations">
+                <a href="https://www.uba.ar/" class="affiliation-link" aria-label="UBA website">
+                    <img src="logo_uba.jpg" alt="UBA" class="affiliation-logo">
+                </a>
+                <a href="https://icc.fcen.uba.ar/" class="affiliation-link" aria-label="ICC website">
+                    <img src="logo_icc.png" alt="ICC" class="affiliation-logo">
+                </a>
+                <a href="https://www.conicet.gov.ar/" class="affiliation-link" aria-label="CONICET website">
+                    <img src="logo_conicet.png" alt="CONICET" class="affiliation-logo">
+                </a>
+                <a href="https://lafhis.dc.uba.ar/" class="affiliation-link" aria-label="LaFHIS website">
+                    <img src="lafhis.png" alt="LaFHIS" class="affiliation-logo">
+                </a>
+            </div>
+        </header>
+
+        <section id="contact" style="padding: 24px 0; margin-bottom: 30px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div style="display: flex; align-items: center; gap: 16px;">
+                <span class="lang-en" style="font-family: 'DM Mono', monospace; font-size: 0.8rem; text-transform: uppercase; color: var(--accent); letter-spacing: 1px;">Contact</span>
+                <span class="lang-es" style="font-family: 'DM Mono', monospace; font-size: 0.8rem; text-transform: uppercase; color: var(--accent); letter-spacing: 1px;">Contacto</span>
+                <a href="mailto:dwappner@dc.uba.ar" style="font-size: 1.1rem; color: var(--text); font-weight: 500; border: none; transition: color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text)'">dwappner@dc.uba.ar</a>
+            </div>
+            
+            <div style="display: flex; gap: 20px; align-items: center;">
+                <a href="https://github.com/DaniWppner/" aria-label="GitHub" target="_blank" style="display: inline-flex; border: none;">
+                    <img src="github_icon.png" alt="GitHub" style="height: 24px; transition: all 0.3s ease; opacity: 0.8;" onmouseover="this.style.opacity='1'; this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='0.8'; this.style.transform='translateY(0)'">
+                </a>
+                <a href="https://www.linkedin.com/in/daniel-wappner-3b2053279/" aria-label="LinkedIn" target="_blank" style="display: inline-flex; border: none;">
+                    <img src="linkedin_icon.png" alt="LinkedIn" style="height: 24px; transition: all 0.3s ease; opacity: 0.8;" onmouseover="this.style.opacity='1'; this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='0.8'; this.style.transform='translateY(0)'">
+                </a>
+                <a href="https://lafhis.dc.uba.ar/" aria-label="LaFHIS" target="_blank" style="display: inline-flex; border: none;">
+                    <img src="lafhis.png" alt="LaFHIS" style="height: 24px; transition: all 0.3s ease; opacity: 0.8;" onmouseover="this.style.opacity='1'; this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='0.8'; this.style.transform='translateY(0)'">
+                </a>
+            </div>
+        </section>
+
+        <section id="research" style="border-top: none;">
+            <h2 class="lang-en">Research Areas</h2>
+            <h2 class="lang-es">Áreas de Investigación</h2>
+
+            <div class="research-list">
+                <div class="research-item research-item--blue">
+                    <div class="research-item-meta">
+                        <div class="research-title lang-en">OS Security</div>
+                        <div class="research-title lang-es">Seguridad en SO</div>
+                    </div>
+                    <div class="research-item-body">
+                        <p class="lang-en">Employing behavior-preserving abstractions to guide vulnerability discovery on the Linux kernel and operating systems.</p>
+                        <p class="lang-es">Uso de abstracciones que preservan el comportamiento para guiar el descubrimiento de vulnerabilidades en el kernel de Linux y sistemas operativos.</p>
+                        <div class="tags">
+                            <span class="tag">Linux Kernel</span><span class="tag">Vulnerability Discovery</span><span class="tag">Syzkaller</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="research-item research-item--teal">
+                    <div class="research-item-meta">
+                        <div class="research-title lang-en">Program Analysis</div>
+                        <div class="research-title lang-es">Análisis de Programas</div>
+                    </div>
+                    <div class="research-item-body">
+                        <p class="lang-en">Automatic program analysis towards program verification and validation.</p>
+                        <p class="lang-es">Análisis automático de programas orientado a la verificación y validación de software.</p>
+                        <div class="tags">
+                            <span class="tag">Static Analysis</span><span class="tag">LLVM</span><span class="tag">Fuzzing</span><span class="tag">Formal Methods</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="research-item research-item--amber">
+                    <div class="research-item-meta">
+                        <div class="research-title lang-en">Smart Contracts <br><span style="font-size: 0.75rem; font-weight: 400; color: var(--secondary);">(Past Work)</span></div>
+                        <div class="research-title lang-es">Smart Contracts <br><span style="font-size: 0.75rem; font-weight: 400; color: var(--secondary);">(Trabajo Previo)</span></div>
+                    </div>
+                    <div class="research-item-body">
+                        <p class="lang-en">Generating validation-oriented abstractions of Solidity source code through dynamic symbolic execution.</p>
+                        <p class="lang-es">Generación de abstracciones orientadas a la validación de código fuente Solidity mediante ejecución simbólica dinámica.</p>
+                        <div class="tags">
+                            <span class="tag">Solidity</span><span class="tag">Symbolic Execution</span><span class="tag">Model Checking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="publications">
+            <h2 class="lang-en">Publications</h2>
+            <h2 class="lang-es">Publicaciones</h2>
+
+            <div class="pub-item">
+                <span class="pub-badge lang-en">Conference</span>
+                <span class="pub-badge lang-es">Conferencia</span>
+                <a href="https://revistas.unlp.edu.ar/JAIIO/article/view/18201" target="_blank" class="pub-title">Smart Contract Abstraction through dynamic symbolic execution</a>
+                <div class="pub-meta">
+                    <p>EST Seminar at 52th Jornadas Argentinas de Informática (JAIIO) · July 2023.</p>
+                </div>
+                <div class="pub-links">
+                    <a href="https://revistas.unlp.edu.ar/JAIIO/article/view/18201" target="_blank">Paper ↗</a>
+                </div>
+            </div>
+
+            <div class="pub-item">
+                <span class="pub-badge lang-en">Thesis</span>
+                <span class="pub-badge lang-es">Tesis de Grado</span>
+                <a href="http://hdl.handle.net/20.500.12110/seminario_nCOM000535_Wappner" target="_blank"
+                    class="pub-title">Licenciatura Thesis in Computer Science (MS-equivalent)</a>
+                <div class="pub-meta">
+                    <p class="lang-en"><strong>Lic. en Ciencias de la Computación</strong> · Universidad de Buenos Aires, FCEyN · July 2024</p>
+                    <p class="lang-es"><strong>Lic. en Ciencias de la Computación</strong> · Universidad de Buenos Aires, FCEyN · Julio 2024</p>
+                    <p class="lang-en" style="margin-top: 4px;">Advisor: Diego Garbervetsky</p>
+                    <p class="lang-es" style="margin-top: 4px;">Director: Diego Garbervetsky</p>
+                </div>
+                <div class="pub-links">
+                    <a href="http://hdl.handle.net/20.500.12110/seminario_nCOM000535_Wappner" target="_blank">PDF ↗</a>
+                </div>
+            </div>
+        </section>
+
+ <section id="events">
+            <h2 class="lang-en">Talks & Events</h2>
+            <h2 class="lang-es">Charlas y Eventos</h2>
+            <ul style="list-style-type: none; gap: 24px; display: flex; flex-direction: column; font-size: 0.95rem; padding-left: 10px;">
+                <li style="position: relative; padding-left: 18px;">
+                    <span style="position: absolute; left: 0; color: var(--accent);">▹</span>
+                    <strong><a href="https://sites.google.com/dc.exa.unrc.edu.ar/facas2026/" target="_blank">FACAS 2026</a></strong>
+                    <div style="margin-top: 4px; font-size: 0.9rem; color: var(--secondary);">
+                        Argentine Workshop of Foundations for Analysis and Automatic Construction of Software · Villa Carlos Paz, Argentina
+                    </div>
+                    <div class="lang-en" style="margin-top: 6px; font-size: 0.9rem; color: var(--text);">
+                        Presentation: <em>"State-Directed Fuzzing of Operating System Modules"</em>
+                    </div>
+                    <div class="lang-es" style="margin-top: 6px; font-size: 0.9rem; color: var(--text);">
+                        Presentación: <em>"State-Directed Fuzzing of Operating System Modules"</em>
+                    </div>
+                </li>
+                
+                <li style="position: relative; padding-left: 18px;">
+                    <span style="position: absolute; left: 0; color: var(--accent);">▹</span>
+                    <strong><a href="https://glyc.dc.uba.ar/claws-2025/" target="_blank">CLAWS 2025</a></strong>
+                    <div style="margin-top: 4px; font-size: 0.9rem; color: var(--secondary);">
+                        Computational Logic and Applications Winter School · GTIIT, Shantou, China
+                    </div>
+                </li>
+                
+                <li style="position: relative; padding-left: 18px;">
+                    <span style="position: absolute; left: 0; color: var(--accent);">▹</span>
+                    <strong><a href="https://sites.google.com/dc.exa.unrc.edu.ar/facas2024/" target="_blank">FACAS 2024</a></strong>
+                    <div style="margin-top: 4px; font-size: 0.9rem; color: var(--secondary);">
+                        11th Argentine Workshop of Foundations for Analysis and Automatic Construction of Software · Rio Cuarto, Argentina
+                    </div>
+                    <div class="lang-en" style="margin-top: 6px; font-size: 0.9rem; color: var(--text);">
+                        Presentation: <em>"Creating Behavior Abstractions through Symbollic Execution on Smart Contracts"</em>
+                    </div>
+                    <div class="lang-es" style="margin-top: 6px; font-size: 0.9rem; color: var(--text);">
+                        Presentación: <em>"Creating Behavior Abstractions through Symbollic Execution on Smart Contracts"</em>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section id="teaching">
+            <h2 class="lang-en">Teaching</h2>
+            <h2 class="lang-es">Docencia</h2>
+            
+            <div class="teaching-content">
+                <p class="lang-en" style="color: var(--secondary); margin-bottom: 16px;">I have been actively involved in university education since 2021, holding teaching positions at both the University of Buenos Aires (UBA) and the Guangdong Technion-Israel Institute of Technology (GTIIT). I teach mostly at courses focused on theoretical Algorithms and Data Structures.</p>
+                
+                <p class="lang-es" style="color: var(--secondary); margin-bottom: 16px;">Participo activamente en la docencia universitaria desde 2021, dictando clases tanto en la Universidad de Buenos Aires (UBA) como en el Guangdong Technion-Israel Institute of Technology (GTIIT). Mi enfoque docente principal se centra en los fundamentos de las ciencias de la computación, específicamente en Algoritmos, Estructuras de Datos e Introducción a la Programación. Asimismo, mi experiencia incluye el dictado de cursos sobre Paradigmas de Programación, Métodos Numéricos y Álgebra Lineal.</p>
+                
+                <div class="tags">
+                    <span class="tag">Algorithms & Data Structures</span>
+                    <span class="tag">Introductory Programming</span>
+                    <span class="tag">Programming Paradigms</span>
+                    <span class="tag">Numerical Methods</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2 class="lang-en">Industry Experience</h2>
+            <h2 class="lang-es">Experiencia en la Industria</h2>
+            <div class="pub-item">
+                <span class="pub-badge">Software Engineer</span>
+                <span class="pub-title">Remitz Inc.</span>
+                <div class="pub-meta">
+                    <p>December 2023 - August 2024 · Remote</p>
+                    <p class="lang-en" style="margin-top: 8px; color: var(--secondary);">Led a small Junior team in designing and implementing ETL systems from scratch, focusing on software architecture and continuous deployment tasks.</p>
+                    <p class="lang-es" style="margin-top: 8px; color: var(--secondary);">Lideré un pequeño equipo de desarrolladores Junior en el diseño e implementación de sistemas ETL desde cero, enfocándome en la arquitectura de software y tareas de despliegue continuo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h3 class="lang-en" style="font-size: 0.9rem; margin-bottom: 12px; color: var(--secondary);">Languages</h3>
+            <h3 class="lang-es" style="font-size: 0.9rem; margin-bottom: 12px; color: var(--secondary);">Idiomas</h3>
+            <div class="tags">
+                <span class="tag" style="background: var(--surface); border: 1px solid var(--border); color: var(--text);">Spanish (Native)</span>
+                <span class="tag" style="background: var(--surface); border: 1px solid var(--border); color: var(--text);">English (C1)</span>
+                <span class="tag" style="background: var(--surface); border: 1px solid var(--border); color: var(--text);">German (B1)</span>
+            </div>
+        </section>
+
+        <footer>
+            <p class="lang-en">&copy; 2026 Daniel Wappner</p>
+            <p class="lang-es">&copy; 2026 Daniel Wappner</p>
+        </footer>
+
+    </div>
+
+    <script>
+        function toggleLanguage() {
+            const isEs = document.body.classList.toggle('es');
+            document.getElementById('lang-label').innerText = isEs ? 'EN' : 'ES';
+        }
+    </script>
+</body>
+
+</html>
